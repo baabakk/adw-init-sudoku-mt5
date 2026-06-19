@@ -1,0 +1,8 @@
+{
+  "name": "@init-sudoku-mt5/scores-service",
+  "version": "0.0.0",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@init-sudoku-mt5/contracts": "*"
+  }
+}
